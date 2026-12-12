@@ -1,0 +1,9 @@
+hf_repo: "SimulaMet/moltbook-observatory-archive"
+subsets:
+  - posts
+  - comments
+  - agents
+  - submolts
+  - word_frequency
+raw_dir: "data/raw"
+clean_dir: "data/clean"

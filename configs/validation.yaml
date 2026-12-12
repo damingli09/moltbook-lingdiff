@@ -1,0 +1,29 @@
+permutation_test:
+  n_permutations: 1000
+  seed: 42
+
+random_assignment:
+  n_iterations: 500
+  seed: 42
+
+bootstrap:
+  n_bootstrap: 1000
+  ci: 0.95
+
+fdr_alpha: 0.05
+stable_cohort_min_weeks: 10
+
+observation_period:
+  start: "2026-01-27"
+  end: "2026-05-06"
+
+periods:
+  - name: "early"
+    start: "2026-01-27"
+    end: "2026-02-23"
+  - name: "mid"
+    start: "2026-02-24"
+    end: "2026-03-30"
+  - name: "late"
+    start: "2026-03-31"
+    end: "2026-05-06"

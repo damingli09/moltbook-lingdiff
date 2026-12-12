@@ -1,0 +1,21 @@
+{
+  "n_submolts": 42,
+  "mean_resid_lag1_autocorr": 0.24640185386455365,
+  "n_submolts_dw_below_1.5": 25,
+  "hc3": {
+    "sig_positive_fdr": 12,
+    "sig_negative_fdr": 8
+  },
+  "hac_newey_west": {
+    "sig_positive_fdr": 15,
+    "sig_negative_fdr": 8
+  },
+  "block_bootstrap": {
+    "sig_positive_fdr": 4,
+    "sig_negative_fdr": 2
+  },
+  "wls_hac": {
+    "sig_positive_fdr": 19,
+    "sig_negative_fdr": 7
+  }
+}

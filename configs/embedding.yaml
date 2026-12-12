@@ -1,0 +1,7 @@
+model_name: "all-MiniLM-L6-v2"
+batch_size: 512
+device: "mps"
+dtype: "float16"
+chunk_size: 100000
+max_posts_per_submolt_week: 1000
+embed_comments: true

@@ -1,0 +1,19 @@
+{
+  "n_events": 12131,
+  "n_agents": 4260,
+  "V1a_prior_predicts_destination": {
+    "mean_sim_prior_dest": 0.5559280828225646,
+    "mean_sim_prior_alt": 0.47243479899336566,
+    "delta": 0.08349328382919897,
+    "t": 84.97766815289242,
+    "p": 0.0
+  },
+  "V1b_first_post_anchoring": {
+    "mean_sim_first_prior_persona": 0.5161732098742496,
+    "mean_sim_first_dest": 0.46178415165589953,
+    "mean_context_shift": -0.09414393116666511,
+    "t": -61.53576259491616,
+    "p": 0.0,
+    "frac_first_post_closer_to_persona_than_dest": 0.5829692523287445
+  }
+}

@@ -1,0 +1,13 @@
+min_unique_agents: 50
+min_total_posts: 500
+min_active_weeks: 8
+min_comments_per_post: 0.5
+n_submolts: 42
+n_per_size_tier: 999
+size_tiers:
+  small: [50, 200]
+  medium: [200, 1000]
+  large: [1000, 999999]
+exclude_submolts:
+  - general
+seed: 42

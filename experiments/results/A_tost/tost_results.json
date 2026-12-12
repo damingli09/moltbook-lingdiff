@@ -1,0 +1,36 @@
+{
+  "estimate": -0.001939923009444329,
+  "se": 7.908797630856158e-05,
+  "n_obs": 321506,
+  "agent_re_sd": 0.10868678216136173,
+  "residual_sd": 0.10490428055107154,
+  "mean_local_convergence_slope": 0.0036641103516263504,
+  "n_weeks_window": 18,
+  "bounds": {
+    "community_convergence_rate": {
+      "delta": 0.0036641103516263504,
+      "p_tost": 0.0,
+      "equivalent": true
+    },
+    "one_agent_sd_over_window": {
+      "delta": 0.006038154564520096,
+      "p_tost": 0.0,
+      "equivalent": true
+    },
+    "reviewer_0.005": {
+      "delta": 0.005,
+      "p_tost": 0.0,
+      "equivalent": true
+    },
+    "strict_0.0025": {
+      "delta": 0.0025,
+      "p_tost": 7.119860256921129e-13,
+      "equivalent": true
+    },
+    "very_strict_0.001": {
+      "delta": 0.001,
+      "p_tost": 1.0,
+      "equivalent": false
+    }
+  }
+}

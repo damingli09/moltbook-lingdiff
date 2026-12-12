@@ -1,0 +1,40 @@
+time_resolution: "W"
+min_posts_per_window: 10
+min_agents_per_window: 5
+
+convergence:
+  sample_size_per_window: 1000
+  seed: 42
+
+divergence:
+  vocabulary_size: 10000
+  smoothing_alpha: 1.0e-6
+  stopword_removal: true
+
+karma:
+  min_agent_posts: 5
+  controls:
+    - log_submolt_size
+    - log_agent_tenure
+    - post_length
+    - week_FE
+    - submolt_FE
+
+stylistic:
+  function_words_path: "configs/function_words.txt"
+  features:
+    - function_word_rate
+    - pronoun_rate
+    - modal_verb_rate
+    - discourse_marker_rate
+    - punctuation_rate
+    - emoji_rate
+    - capitalization_rate
+    - mean_sentence_length
+    - sentence_count
+    - exclamation_rate
+    - question_rate
+    - comma_rate
+
+adaptation:
+  min_agent_posts: 5
